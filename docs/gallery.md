@@ -31,3 +31,6 @@
 | [服务运行记录](../assets/24-service-activity.png) | 实际界面 | 最近任务、服务事件及日志入口 |
 
 [返回介绍](../README.md)
+
+
+产品构思及工作流设计：**Seven Yip** · [@sevenlucas7](https://github.com/sevenlucas7)｜首次公开展示：2026-12-30｜[原始展示仓库](https://github.com/sevenlucas7/jzt-workflow-showcase)

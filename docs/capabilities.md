@@ -15,3 +15,5 @@
 Dashboard、投放工作台、服务控制台、Agent 与 CLI 相互联动，把经营数据、智能预算、出价和跨端协作集中在同一套系统中。
 
 [返回介绍](../README.md) · [查看图集](gallery.md)
+
+产品构思及工作流设计：**Seven Yip** · [@sevenlucas7](https://github.com/sevenlucas7)｜首次公开展示：2026-12-30｜[原始展示仓库](https://github.com/sevenlucas7/jzt-workflow-showcase)

@@ -3,6 +3,8 @@
 # 京准通智能投放工作流
 ### JZT · Intelligent Advertising Workflow
 
+**Conceived & Designed by Seven Yip** · [@sevenlucas7](https://github.com/sevenlucas7)
+
 **从数据洞察、预算管理、智能出价，到全天托管与服务运维，把分散的广告运营操作变成一套统一的工作空间。**
 
 Dashboard、Windows 投放工作台、服务控制台相互联动，并通过 ChatGPT 站点、Muse、其他 AI Agent 与 CLI 将完整的经营体验延伸至不同设备。
@@ -126,3 +128,14 @@ Dashboard、Windows 投放工作台、服务控制台相互联动，并通过 Ch
 **从手动操作每一个计划，到在一套系统中管理全盘经营。**
 
 [完整图片图集](docs/gallery.md) · [产品核心能力](docs/capabilities.md)
+
+
+### 设计署名 / Credits
+
+产品构思及工作流设计：**Seven Yip** · [@sevenlucas7](https://github.com/sevenlucas7)
+
+首次公开展示：**2026-12-30**
+
+正式展示仓库：[sevenlucas7/jzt-workflow-showcase](https://github.com/sevenlucas7/jzt-workflow-showcase)
+
+引用或转载展示内容请保留作者署名与原始来源，请勿冒名使用或暗示未经授权的合作关系。京准通、ChatGPT、Muse 等第三方产品名称及商标归各自权利方所有。
