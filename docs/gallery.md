@@ -13,7 +13,7 @@
 | [进化复盘室](../assets/06-evolution-review.png) | 功能示意 | 经营表现、托管记录 |
 | [首页](../assets/07-home.png) | 界面演示 | 预算与出价双核心 |
 | [预算工作流](../assets/08-budget-workflow.png) | 界面演示 | Excel 导入及核对 |
-| [Dashboard 总览](../assets/09-dashboard.png) | 实际界面去敏演示 | 经营指标、小时快照、日与周期进度 |
+| [Dashboard 总览](../assets/09-dashboard.png) | 实际界面去敏演示 | 青蓝潮汐、液态玻璃随主题、经营指标 |
 | [产品体系](../assets/10-architecture.png) | 功能示意 | 三大工作台与跨端协同 |
 | [Agent / 移动端](../assets/11-agent.png) | 界面示意 | ChatGPT、Muse 交互 |
 | [CLI 工作流](../assets/12-cli.png) | 功能示意 | 查询、草案、授权、回执 |
@@ -24,7 +24,7 @@
 | [Dashboard 品专](../assets/17-dashboard-pinzhuan.png) | 实际界面去敏演示 | 定时下载、数据截止、六项指标及品牌表现 |
 | [Dashboard 环比分析](../assets/18-dashboard-comparison.png) | 实际界面去敏演示 | 两周期、多维筛选、实际指标 |
 | [Dashboard SKU 展开](../assets/19-dashboard-sku.png) | 实际界面去敏演示 | 商品层与渠道层的明细 |
-| [Dashboard 深色玻璃总览](../assets/20-dashboard-dark.png) | 实际界面 | 深色玻璃经营视图 |
+| [Dashboard 深色玻璃总览](../assets/20-dashboard-dark.png) | 实际界面 | 青蓝潮汐、液态玻璃深色玻璃色 |
 | [Dashboard 分时趋势](../assets/21-dashboard-hourly.png) | 实际界面 | 小时花费及对照日趋势 |
 | [Dashboard 详细数据](../assets/22-dashboard-hourly-detail.png) | 实际界面 | 多项经营、成交及效率指标 |
 | [服务控制台](../assets/23-service-health.png) | 实际界面 | 数据覆盖、补下载、服务健康 |
